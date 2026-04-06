@@ -7,9 +7,14 @@
     "author": "",
     "main": "index.js",
     "scripts": {
+        "start": "node index.js",
+        "start:lore": "node lore-server.js",
         "test": "echo \"Error: no test specified\" && exit 1"
     },
     "dependencies": {
+        "@google-cloud/vertexai": "^1.9.2",
+        "@google/genai": "^1.45.0",
+        "google-auth-library": "^9.15.1",
         "hyper-express": "^6.17.3",
         "jsonrepair": "^3.13.0"
     }

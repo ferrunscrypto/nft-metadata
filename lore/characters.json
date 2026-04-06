@@ -1,0 +1,25 @@
+{
+    "setting": "Cyber Heist takes place in a neon-lit cyberpunk city where cat operatives hack corporate vaults to earn CHIP tokens on Bitcoin L1. It's fun, it's chaotic, and the cats love every second of it.",
+    "characters": {
+        "common_operative": {
+            "name": "The Common Operative",
+            "description": "A chubby grey tabby cat with bright green eyes. Wears a dark cyberpunk tech-hoodie with glowing neon green circuit patterns and tactical goggles pushed up on his forehead. Sarcastic, a bit lazy, but surprisingly skilled at hacking. The everyman hero.",
+            "visual": "Chubby grey tabby cat, bright green eyes, dark hoodie with neon green circuit lines, goggles on forehead, slightly smug expression"
+        },
+        "muscle_cat": {
+            "name": "Bricks",
+            "description": "A huge orange tabby cat built like a tank. Has mechanical augmented paws that glow red. Wears a sleeveless tactical vest. Not the brightest, but incredibly loyal and can punch through walls.",
+            "visual": "Large orange tabby cat, mechanical red-glowing paws, sleeveless tactical vest, intimidating but friendly face"
+        },
+        "stealth_cat": {
+            "name": "Whisper",
+            "description": "A sleek black cat with blue-tinted tactical goggles permanently on. Wears a shimmering adaptive camo suit that flickers between visible and invisible. Barely talks. Moves like a shadow.",
+            "visual": "Slim black cat, blue tactical goggles, semi-transparent shimmering suit, sleek and mysterious"
+        }
+    },
+    "locations": {
+        "safehouse": "A messy underground den crammed with screens, energy drink cans, tangled cables, and stolen tech. Home base for the crew.",
+        "the_grid": "A massive quantum computing facility with towering server racks bathed in electric blue light. Heavily guarded.",
+        "motoswap_core": "The ultimate vault — deep beneath the corporate megaplex. Protected by AI sentinels and laser grids. The big score."
+    }
+}

@@ -36,10 +36,23 @@ if (isMainThread) {
         next();
     });
 
+    // Build filename → metadata lookup for per-token URI support
+    const byFilename = {};
+    for (let i = 0; i < metadata.length; i++) {
+        const img = metadata[i]?.image || '';
+        const match = img.match(/\/([^/]+)\.(png|jpg)$/);
+        if (match) {
+            const base = match[1];
+            if (!byFilename[base]) byFilename[base] = metadata[i];
+            if (!byFilename[base + '.json']) byFilename[base + '.json'] = metadata[i];
+        }
+    }
+    console.log(`Built ${Object.keys(byFilename).length} filename lookups`);
+
     // Serve metadata
     app.get('/:id', (req, res) => {
         const id = req.path_parameters.id;
-        const data = metadata[id] || metadata[parseInt(id)];
+        const data = metadata[id] || metadata[parseInt(id)] || byFilename[id];
 
         if (data) {
             res.status(200).json(data);
